@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-06T08:59:30.763828",
+  "last_updated": "2026-11-11T08:03:47.668874",
   "digests": [
     {
       "id": "2026-W09-sat",
@@ -423,6 +423,15 @@
       "file": "digest-2026-W45-fri.json",
       "newsletter_count": 15,
       "rss_article_count": 117
+    },
+    {
+      "id": "2026-W46-wed",
+      "run_date": "2026-11-11",
+      "date_range_start": "2026-11-08",
+      "date_range_end": "2026-11-11",
+      "file": "digest-2026-W46-wed.json",
+      "newsletter_count": 19,
+      "rss_article_count": 125
     }
   ]
 }
