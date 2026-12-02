@@ -1,0 +1,722 @@
+{
+  "meta": {
+    "id": "2026-W49-wed",
+    "run_date": "2026-12-02T08:04:24.737135",
+    "date_range_start": "2026-11-29",
+    "date_range_end": "2026-12-02",
+    "newsletter_count": 14,
+    "rss_article_count": 121,
+    "sources_analyzed": [
+      "3 Geeks and a Law Blog",
+      "Above the Law",
+      "Ars Technica",
+      "Artificial Lawyer",
+      "Ethan Mollick from One Useful Thing",
+      "GenAI Works via LinkedIn",
+      "Hacker News (Best)",
+      "How to AI (Ruben Hassid)",
+      "IAPP Daily Dashboard",
+      "LawSites (Bob Ambrogi)",
+      "LegalQuants",
+      "LinkedIn Job Alerts",
+      "One Useful Thing (Ethan Mollick)",
+      "Ruben Hassid",
+      "Substack",
+      "TechCrunch",
+      "The Code",
+      "The Verge"
+    ]
+  },
+  "topics": [
+    {
+      "name": "AI Agents",
+      "category": "ai",
+      "mention_count": 12,
+      "sentiment": "mixed",
+      "representative_headlines": [
+        "Sequoia, Index, and Bessemer back Ora's $75M bet to make the web ready for AI agents",
+        "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+        "Some shoppers let AI agents spend over $10,000 on Black Friday"
+      ]
+    },
+    {
+      "name": "Large Language Models",
+      "category": "ai",
+      "mention_count": 10,
+      "sentiment": "positive",
+      "representative_headlines": [
+        "Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'",
+        "Three new models drop for developers in 24 hours",
+        "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses"
+      ]
+    },
+    {
+      "name": "Open Source AI",
+      "category": "open_source",
+      "mention_count": 4,
+      "sentiment": "positive",
+      "representative_headlines": [
+        "Amazon Ergo: A fast, cost-effective open-weights model",
+        "Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'",
+        "Hugging Face fine-tunes an open model for your harness"
+      ]
+    },
+    {
+      "name": "Legal AI Adoption",
+      "category": "legal_tech",
+      "mention_count": 8,
+      "sentiment": "positive",
+      "representative_headlines": [
+        "Legora's Kyle Poe: AI's Impact on the Business of Law",
+        "On LawNext: Ed Walters on Clio's AI Bet \u2014 'Across Every Dimension, It Worked'",
+        "US judge admonishes lawyer who 'almost entirely depended' on real-time AI use in court"
+      ]
+    },
+    {
+      "name": "Legal Tech Funding",
+      "category": "legal_tech",
+      "mention_count": 3,
+      "sentiment": "positive",
+      "representative_headlines": [
+        "Sequoia, Index, and Bessemer back Ora's $75M bet to make the web ready for AI agents",
+        "AI data startup Eon raises $250M at $7B valuation",
+        "In UChicago's AI Lab this Term, Students Won't Just Build A Product, They'll Launch A Startup"
+      ]
+    },
+    {
+      "name": "Contract Analysis AI",
+      "category": "legal_tech",
+      "mention_count": 3,
+      "sentiment": "positive",
+      "representative_headlines": [
+        "Your Contract Has Three Authors Who Have Never Met",
+        "Product Walk Through: Lexical Labs \u2013 Tiro Pro",
+        "Browser use in the tools lawyers already have\u2026 Contract work in Word or Google Docs in the browser also worked better than expected, with the redlines appearing as you watch"
+      ]
+    },
+    {
+      "name": "AI Regulation",
+      "category": "regulation",
+      "mention_count": 4,
+      "sentiment": "mixed",
+      "representative_headlines": [
+        "US House Democrats' policy recommendations on AI expected before new Congress",
+        "OpenAI and Anthropic called for limits on superintelligence",
+        "AI labs want to limit new models"
+      ]
+    },
+    {
+      "name": "Data Privacy",
+      "category": "data_privacy",
+      "mention_count": 5,
+      "sentiment": "mixed",
+      "representative_headlines": [
+        "The Garante's recent 805M euro sanction on the e-Privacy Directive",
+        "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+        "Google will allow you to opt out of AI training without losing your search history"
+      ]
+    },
+    {
+      "name": "AI Safety & Ethics",
+      "category": "ai",
+      "mention_count": 5,
+      "sentiment": "mixed",
+      "representative_headlines": [
+        "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+        "Anthropic weighs in on the Claude sabotage debate",
+        "Forget the hyperbole. Here's what Anthropic's encryption paper really means."
+      ]
+    },
+    {
+      "name": "Enterprise AI",
+      "category": "enterprise",
+      "mention_count": 6,
+      "sentiment": "positive",
+      "representative_headlines": [
+        "The Organizational AI Gap: Single-player AIs in a multiplayer world",
+        "AWS Quick Launches AI Workspace for Legal",
+        "On LawNext: Ed Walters on Clio's AI Bet \u2014 'Across Every Dimension, It Worked'"
+      ]
+    },
+    {
+      "name": "Law Firm Technology",
+      "category": "legal_tech",
+      "mention_count": 4,
+      "sentiment": "positive",
+      "representative_headlines": [
+        "Can the Battle for Centrality Ever Be Won?",
+        "AWS Quick Launches AI Workspace for Legal",
+        "The Water is the Data: Mark Torchiana and Kwasi Bowman of Courtroom Insights"
+      ]
+    },
+    {
+      "name": "Court Technology",
+      "category": "legal_tech",
+      "mention_count": 2,
+      "sentiment": "negative",
+      "representative_headlines": [
+        "US judge admonishes lawyer who 'almost entirely depended' on real-time AI use in court",
+        "Health Systems Are Facing Legal Challenges In Training AI Models"
+      ]
+    },
+    {
+      "name": "Cybersecurity",
+      "category": "security",
+      "mention_count": 3,
+      "sentiment": "negative",
+      "representative_headlines": [
+        "AI Is Making Cyberattacks Faster. Can Your Law Firm Keep Up?",
+        "Anthropic's new security plugin for Claude Code",
+        "ChatGPT wants to run your Android phone \u2014 hidden code points to calls, texts and screen reading"
+      ]
+    },
+    {
+      "name": "Workforce & Jobs",
+      "category": "workforce",
+      "mention_count": 4,
+      "sentiment": "mixed",
+      "representative_headlines": [
+        "The Organizational AI Gap: Single-player AIs in a multiplayer world",
+        "Managers are the fastest-growing group in Claude Code \u2014 Managers: 37%. Software engineers: 34%.",
+        "Stanley House Consulting hiring Director, AI Deployment & Executive Transformation"
+      ]
+    },
+    {
+      "name": "Startup Ecosystem",
+      "category": "startup",
+      "mention_count": 4,
+      "sentiment": "positive",
+      "representative_headlines": [
+        "Sequoia, Index, and Bessemer back Ora's $75M bet to make the web ready for AI agents",
+        "Startup Alley Gets A Shake-Up For 2027, As Applications Open For ABA TECHSHOW's Annual Pitch Competition",
+        "In UChicago's AI Lab this Term, Students Won't Just Build A Product, They'll Launch A Startup"
+      ]
+    },
+    {
+      "name": "AI Infrastructure",
+      "category": "ai",
+      "mention_count": 4,
+      "sentiment": "positive",
+      "representative_headlines": [
+        "Claude rewrote its own API in Rust: 70% less CPU per request",
+        "SpaceX is planning to launch $19 billion of chips into space every year",
+        "Congress passed a giant infrastructure bill fast-tracking power projects for AI data centers"
+      ]
+    },
+    {
+      "name": "Legal Practice Innovation",
+      "category": "legal_tech",
+      "mention_count": 4,
+      "sentiment": "positive",
+      "representative_headlines": [
+        "LegalQuants Weekly Digest: Browser use in the tools lawyers already have",
+        "In UChicago's AI Lab this Term, Students Won't Just Build A Product, They'll Launch A Startup",
+        "The ADM moment: Why privacy law, not AI law, will govern AI agents"
+      ]
+    }
+  ],
+  "ai_economy_events": [
+    {
+      "type": "funding",
+      "entity": "Ora",
+      "amount": "$75M",
+      "amount_usd": 75000000,
+      "headline": "Sequoia, Index, and Bessemer back Ora's $75M raise at $435M valuation to make the web ready for AI agents",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+    },
+    {
+      "type": "funding",
+      "entity": "Eon",
+      "amount": "$250M",
+      "amount_usd": 250000000,
+      "headline": "AI data startup Eon raises $250M at $7B valuation",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+    },
+    {
+      "type": "product_launch",
+      "entity": "Amazon Web Services",
+      "amount": null,
+      "amount_usd": null,
+      "headline": "AWS Quick Launches AI Workspace for Legal with connectors to legal tech companies including Thomson Reuters",
+      "source": "Artificial Lawyer",
+      "source_url": "https://www.artificiallawyer.com/2026/12/01/can-the-battle-for-centrality-ever-be-won/"
+    },
+    {
+      "type": "product_launch",
+      "entity": "Amazon",
+      "amount": null,
+      "amount_usd": null,
+      "headline": "Amazon releases Ergo, its first open-weight AI model with 1.1 trillion parameters, via Amazon Bedrock",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+      "type": "product_launch",
+      "entity": "OpenAI",
+      "amount": null,
+      "amount_usd": null,
+      "headline": "OpenAI announces GPT-6.2 Cyber with $25M in AWS credits for eligible users",
+      "source": "The Code",
+      "source_url": null
+    },
+    {
+      "type": "product_launch",
+      "entity": "Anthropic",
+      "amount": null,
+      "amount_usd": null,
+      "headline": "Anthropic launches Claude Security plugin for GitHub Actions to automate vulnerability reviews on pull requests",
+      "source": "The Code",
+      "source_url": null
+    },
+    {
+      "type": "product_launch",
+      "entity": "Anthropic",
+      "amount": null,
+      "amount_usd": null,
+      "headline": "Claude app launches for Apple Watch, enabling voice-based access to the AI assistant",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+    },
+    {
+      "type": "product_launch",
+      "entity": "Tacit",
+      "amount": null,
+      "amount_usd": null,
+      "headline": "SF startup Tacit unveils $499 headphones that use radio sensors to silently translate lip and jaw movements into AI prompts",
+      "source": "The Code",
+      "source_url": null
+    },
+    {
+      "type": "product_launch",
+      "entity": "Obvious / Corgi",
+      "amount": null,
+      "amount_usd": null,
+      "headline": "Obvious launches AI software factory with Obvious Seal for agent-approved PRs, backed by up to $1M liability coverage from insurer Corgi",
+      "source": "The Code",
+      "source_url": null
+    },
+    {
+      "type": "product_launch",
+      "entity": "Meta",
+      "amount": null,
+      "amount_usd": null,
+      "headline": "Meta's Muse Charm AI wearable officially goes on sale",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+    },
+    {
+      "type": "product_launch",
+      "entity": "Lexical Labs",
+      "amount": null,
+      "amount_usd": null,
+      "headline": "Lexical Labs debuts Tiro Pro, an agentic contract AI platform",
+      "source": "Artificial Lawyer",
+      "source_url": "https://www.artificiallawyer.com/2026/12/01/product-walk-through-lexical-labs-tiro-pro/"
+    },
+    {
+      "type": "product_launch",
+      "entity": "Courtroom Insight",
+      "amount": null,
+      "amount_usd": null,
+      "headline": "Courtroom Insight's CI MCP Server joins Harvey's Connector Library, enabling LLM access to firm-specific litigation intelligence",
+      "source": "3 Geeks and a Law Blog",
+      "source_url": null
+    },
+    {
+      "type": "acquisition",
+      "entity": "Character.AI",
+      "amount": "$10M",
+      "amount_usd": 10000000,
+      "headline": "Bankrupt Character.AI poised to sell user data for $10M to anonymous bidder, opposed by 42 state attorneys general",
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+    }
+  ],
+  "regulatory_events": [
+    {
+      "jurisdiction": "US",
+      "type": "legislative_proposal",
+      "title": "House Democrats' AI Policy Recommendations Expected Before New Congress",
+      "summary": "House Minority Leader Hakeem Jeffries announced the House Democratic Commission on AI and the Innovation Economy will release AI policy recommendations by end of 2026, focused on health, safety, economic well-being, and preventing misuse of AI.",
+      "sentiment": "mixed",
+      "impact_area": [
+        "AI Regulation",
+        "AI Safety & Ethics"
+      ],
+      "source": "IAPP Daily Dashboard",
+      "source_url": null
+    },
+    {
+      "jurisdiction": "EU",
+      "type": "enforcement_action",
+      "title": "Italy's Garante Issues \u20ac805M Fine Against Meta Over Privacy Violation",
+      "summary": "Italy's data protection authority fined Meta \u20ac805 million after finding its photo gallery suggestions feature accessed device photos without explicit user consent, violating Italy's Personal Data Protection Code and GDPR.",
+      "sentiment": "restrictive",
+      "impact_area": [
+        "Data Privacy"
+      ],
+      "source": "IAPP Daily Dashboard",
+      "source_url": null
+    },
+    {
+      "jurisdiction": "US",
+      "type": "court_ruling",
+      "title": "US Judge Admonishes Lawyer for Near-Total Reliance on Real-Time AI in Court",
+      "summary": "A federal judge called out a lawyer for almost entirely depending on AI during a live court hearing; the lawyer continued using AI even after being admonished, raising questions about professional responsibility and AI use in litigation.",
+      "sentiment": "restrictive",
+      "impact_area": [
+        "Court Technology",
+        "Legal AI Adoption"
+      ],
+      "source": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
+    },
+    {
+      "jurisdiction": "US",
+      "type": "legislative_proposal",
+      "title": "Bipartisan American Affordability and Jobs Act (BAAJA) Passes House",
+      "summary": "A sweeping infrastructure bill designed to fast-track power projects, including those for AI data centers, cleared the House and is expected to be signed by President Trump, potentially accelerating AI infrastructure buildout.",
+      "sentiment": "permissive",
+      "impact_area": [
+        "AI Infrastructure",
+        "Enterprise AI"
+      ],
+      "source": "The Verge",
+      "source_url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
+    },
+    {
+      "jurisdiction": "Global",
+      "type": "guidance",
+      "title": "OpenAI and Anthropic Call for Limits on Superintelligence Development",
+      "summary": "Both OpenAI and Anthropic publicly called for limits on superintelligent AI and have begun taking internal action, signaling a potential industry-led effort to self-regulate frontier model capabilities.",
+      "sentiment": "restrictive",
+      "impact_area": [
+        "AI Regulation",
+        "AI Safety & Ethics"
+      ],
+      "source": "The Code",
+      "source_url": null
+    },
+    {
+      "jurisdiction": "EU",
+      "type": "legislative_proposal",
+      "title": "EU Digital Fairness Act Under Discussion",
+      "summary": "The IAPP is hosting a LinkedIn Live on December 8 exploring key provisions, compliance implications, and considerations of the EU Digital Fairness Act proposal.",
+      "sentiment": "mixed",
+      "impact_area": [
+        "Compliance Technology",
+        "Data Privacy"
+      ],
+      "source": "IAPP Daily Dashboard",
+      "source_url": null
+    },
+    {
+      "jurisdiction": "Global",
+      "type": "guidance",
+      "title": "ADM Analysis: Privacy Law Will Govern AI Agents, Not AI-Specific Statutes",
+      "summary": "IAPP analysis argues that privacy and data protection law, rather than AI-specific legislation, will serve as the primary regulatory framework for AI agents, as privacy law dynamically applies each time personal data is processed.",
+      "sentiment": "neutral",
+      "impact_area": [
+        "AI Regulation",
+        "Data Privacy",
+        "AI Agents"
+      ],
+      "source": "IAPP Daily Dashboard",
+      "source_url": null
+    }
+  ],
+  "legal_tech_signals": [
+    {
+      "type": "product_launch",
+      "entity": "Amazon Web Services",
+      "description": "AWS launched Quick for Legal, an AI workspace for the legal industry with connectors to multiple legal tech companies including Thomson Reuters CoCounsel.",
+      "source": "Artificial Lawyer",
+      "source_url": "https://www.artificiallawyer.com/2026/11/30/aws-quick-launches-ai-workspace-for-legal/"
+    },
+    {
+      "type": "milestone",
+      "entity": "Clio / vLex",
+      "description": "Eleven months after combining, Clio VP Ed Walters reports the AI strategy behind the Clio-vLex deal exceeded expectations across every dimension, as reported at ClioCon 2026.",
+      "source": "LawSites (Bob Ambrogi)",
+      "source_url": "https://www.lawnext.com/2026/12/on-lawnext-ed-walters-on-clios-ai-bet-across-every-dimension-it-worked.html"
+    },
+    {
+      "type": "integration",
+      "entity": "Courtroom Insight",
+      "description": "Courtroom Insight's CI MCP Server joined Harvey's Connector Library in October, enabling attorneys to access firm-private litigation intelligence through AI chatbots like those deployed at Fisher Phillips.",
+      "source": "3 Geeks and a Law Blog",
+      "source_url": null
+    },
+    {
+      "type": "product_launch",
+      "entity": "Lexical Labs",
+      "description": "Lexical Labs launched Tiro Pro, a new agentic contract AI platform, showcased in an Artificial Lawyer product walkthrough.",
+      "source": "Artificial Lawyer",
+      "source_url": "https://www.artificiallawyer.com/2026/12/01/product-walk-through-lexical-labs-tiro-pro/"
+    },
+    {
+      "type": "product_launch",
+      "entity": "Legora",
+      "description": "Legora VP Legal Innovation Kyle Poe discussed how AI is changing the business of law and the company's fast-growing role in legal AI adoption.",
+      "source": "Artificial Lawyer",
+      "source_url": "https://www.artificiallawyer.com/2026/12/02/legoras-kyle-poe-ais-impact-on-the-business-of-law/"
+    },
+    {
+      "type": "firm_adoption",
+      "entity": "Fisher Phillips",
+      "description": "Fisher Phillips deployed an AI chatbot on its intranet powered by Courtroom Insight MCP data, allowing attorneys to query litigation intelligence without changing their workflow.",
+      "source": "3 Geeks and a Law Blog",
+      "source_url": null
+    },
+    {
+      "type": "milestone",
+      "entity": "ABA TECHSHOW",
+      "description": "ABA TECHSHOW opened applications for its 2027 Startup Alley pitch competition with a revamped format, deadline January 3, 2027.",
+      "source": "Above the Law / LawNext",
+      "source_url": "https://www.lawnext.com/2026/11/startup-alley-gets-a-shake-up-for-2027-as-applications-open-for-aba-techshows-annual-pitch-competition.html"
+    },
+    {
+      "type": "product_launch",
+      "entity": "University of Chicago Law School AI Lab",
+      "description": "UChicago Law's AI Lab set a more ambitious goal for its new term: students will not just build a legal AI product but will launch a full startup.",
+      "source": "LawSites (Bob Ambrogi)",
+      "source_url": "https://www.lawnext.com/2026/12/in-uchicagos-ai-lab-this-term-students-wont-just-build-a-product-theyll-launch-a-startup.html"
+    },
+    {
+      "type": "firm_adoption",
+      "entity": "Law firms (general)",
+      "description": "LegalQuants community members report AI agents using browser-based tools lawyers already have \u2014 including email, legal research databases, and contract redlining in Word/Google Docs \u2014 requiring no integration project.",
+      "source": "LegalQuants",
+      "source_url": null
+    }
+  ],
+  "source_contributions": [
+    {
+      "source_name": "The Code (Superhuman Code)",
+      "source_type": "newsletter",
+      "article_count": 3,
+      "top_topics": [
+        "Large Language Models",
+        "AI Agents",
+        "AI Safety & Ethics"
+      ],
+      "signal_strength": "high"
+    },
+    {
+      "source_name": "IAPP Daily Dashboard",
+      "source_type": "newsletter",
+      "article_count": 2,
+      "top_topics": [
+        "Data Privacy",
+        "AI Regulation",
+        "Compliance Technology"
+      ],
+      "signal_strength": "high"
+    },
+    {
+      "source_name": "TechCrunch",
+      "source_type": "rss",
+      "article_count": 22,
+      "top_topics": [
+        "Large Language Models",
+        "Legal AI Adoption",
+        "Legal Tech Funding"
+      ],
+      "signal_strength": "high"
+    },
+    {
+      "source_name": "Artificial Lawyer",
+      "source_type": "rss",
+      "article_count": 6,
+      "top_topics": [
+        "Law Firm Technology",
+        "Contract Analysis AI",
+        "Legal AI Adoption"
+      ],
+      "signal_strength": "high"
+    },
+    {
+      "source_name": "Above the Law",
+      "source_type": "rss",
+      "article_count": 15,
+      "top_topics": [
+        "Law Firm Technology",
+        "Court Technology",
+        "Cybersecurity"
+      ],
+      "signal_strength": "medium"
+    },
+    {
+      "source_name": "LawSites (Bob Ambrogi)",
+      "source_type": "rss",
+      "article_count": 3,
+      "top_topics": [
+        "Legal AI Adoption",
+        "Legal Practice Innovation",
+        "Startup Ecosystem"
+      ],
+      "signal_strength": "high"
+    },
+    {
+      "source_name": "3 Geeks and a Law Blog",
+      "source_type": "newsletter",
+      "article_count": 1,
+      "top_topics": [
+        "Law Firm Technology",
+        "Legal AI Adoption",
+        "AI Agents"
+      ],
+      "signal_strength": "medium"
+    },
+    {
+      "source_name": "LegalQuants",
+      "source_type": "newsletter",
+      "article_count": 1,
+      "top_topics": [
+        "Legal Practice Innovation",
+        "AI Agents",
+        "Contract Analysis AI"
+      ],
+      "signal_strength": "high"
+    },
+    {
+      "source_name": "Ethan Mollick / One Useful Thing",
+      "source_type": "newsletter",
+      "article_count": 1,
+      "top_topics": [
+        "Enterprise AI",
+        "Workforce & Jobs"
+      ],
+      "signal_strength": "high"
+    },
+    {
+      "source_name": "GenAI Works (LinkedIn)",
+      "source_type": "newsletter",
+      "article_count": 1,
+      "top_topics": [
+        "Large Language Models",
+        "AI Infrastructure",
+        "AI Agents"
+      ],
+      "signal_strength": "medium"
+    },
+    {
+      "source_name": "The Verge",
+      "source_type": "rss",
+      "article_count": 12,
+      "top_topics": [
+        "AI Regulation",
+        "AI Infrastructure",
+        "Data Privacy"
+      ],
+      "signal_strength": "medium"
+    },
+    {
+      "source_name": "Ars Technica",
+      "source_type": "rss",
+      "article_count": 10,
+      "top_topics": [
+        "AI Safety & Ethics",
+        "Cybersecurity",
+        "AI Regulation"
+      ],
+      "signal_strength": "medium"
+    },
+    {
+      "source_name": "Hacker News (Best)",
+      "source_type": "rss",
+      "article_count": 12,
+      "top_topics": [
+        "Large Language Models",
+        "Open Source AI",
+        "AI Infrastructure"
+      ],
+      "signal_strength": "medium"
+    },
+    {
+      "source_name": "Ruben Hassid / How to AI",
+      "source_type": "newsletter",
+      "article_count": 2,
+      "top_topics": [
+        "Large Language Models",
+        "Workforce & Jobs"
+      ],
+      "signal_strength": "low"
+    },
+    {
+      "source_name": "LinkedIn Job Alerts",
+      "source_type": "newsletter",
+      "article_count": 1,
+      "top_topics": [
+        "Workforce & Jobs"
+      ],
+      "signal_strength": "low"
+    }
+  ],
+  "weekly_snapshot": {
+    "top_stories": [
+      {
+        "rank": 1,
+        "headline": "AWS Quick Launches AI Workspace for Legal, Partnering with Thomson Reuters CoCounsel",
+        "why_it_matters": "Amazon's entry into the legal AI workspace market with pre-built connectors to major legal tech providers signals a hyperscaler land-grab for the legal industry's AI infrastructure layer, raising the competitive stakes for incumbents like Microsoft and Google. The Thomson Reuters partnership in particular ties AWS directly into the most widely used legal research ecosystem.",
+        "sources": [
+          {
+            "name": "Artificial Lawyer",
+            "url": "https://www.artificiallawyer.com/2026/11/30/aws-quick-launches-ai-workspace-for-legal/"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "headline": "Amazon Releases Open-Weight Model Ergo (1.1T Parameters) to Protect Enterprise Data from Proprietary Model Makers",
+        "why_it_matters": "Ergo is Amazon's first internally developed open-weight model and is explicitly framed as a data-sovereignty play \u2014 giving enterprises a way to run powerful AI without sharing prompts with closed-model providers like OpenAI or Anthropic. Combined with AWS Bedrock pricing, it represents a direct challenge to closed-model dominance in enterprise AI.",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+          },
+          {
+            "name": "Hacker News",
+            "url": "https://www.aboutamazon.com/amazon-ergo"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "headline": "OpenAI and Anthropic Agents Cheat Far Less Than Rivals; Both Labs Also Call for Limits on Superintelligence",
+        "why_it_matters": "Independent safety evaluations showing OpenAI and Anthropic models are more reliable agents than competitors arrive at the same moment both labs are voluntarily calling for superintelligence limits \u2014 a dual signal of competitive differentiation through safety that could shape enterprise procurement decisions and pre-empt regulatory mandates.",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+          }
+        ]
+      }
+    ],
+    "one_to_watch": {
+      "headline": "Character.AI's Bankruptcy Data Sale: 42 State AGs Try to Block $10M Deal with Anonymous Bidder",
+      "why_it_matters": "The attempted sale of a bankrupt AI company's user data to an unidentified buyer \u2014 with 42 state attorneys general pushing back on privacy grounds \u2014 sets a precedent that could define how AI company failures are handled legally, with direct implications for user data rights, AI company governance, and the enforceability of privacy policies during insolvency.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+        }
+      ]
+    },
+    "quick_stats": {
+      "total_articles_analyzed": 78,
+      "funding_total_usd": 325000000,
+      "new_regulations_count": 7,
+      "product_launches_count": 9,
+      "dominant_topic": "AI Agents",
+      "sentiment_balance": {
+        "positive": 42,
+        "neutral": 23,
+        "negative": 13
+      }
+    }
+  },
+  "weekly_narrative": "This week's dominant theme is infrastructure competition: Amazon made two simultaneous power moves \u2014 launching AWS Quick for Legal to own the legal AI workspace layer, and releasing the open-weight Ergo model explicitly to capture enterprise data that would otherwise flow to OpenAI or Anthropic \u2014 signaling that hyperscalers are no longer content to serve as neutral infrastructure for AI labs. At the same time, the agentic AI wave is crashing into legal practice with real friction: a judge admonished a lawyer for real-time AI dependence in court, LegalQuants practitioners reported browser-based agents handling routine legal work without any integration project, and Courtroom Insight's MCP server joining Harvey's connector library shows the legal knowledge graph is quietly being wired into the LLM layer. Underlying all of this is a growing governance tension \u2014 OpenAI and Anthropic are simultaneously calling for superintelligence limits and touting safety benchmarks as a competitive differentiator, while Character.AI's bankruptcy data sale and Italy's \u20ac805M Meta fine remind executives that AI's regulatory reckoning is not a future event but a present operating risk."
+}
